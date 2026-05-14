@@ -1,0 +1,6 @@
+.my/
+.env
+.env.local
+.github/
+*.pptx
+.DS_Store
